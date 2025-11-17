@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Empire Carpet & Upholstery — White & Gold Luxury Edition</title>
+  <meta name="description" content="Premium white & gold luxury carpet, rug, and upholstery cleaning for NYC & Long Island. 5-Star service." />
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --gold: #d4af37;
+      --gold-light: #f9e9b5;
+      --gold-gradient: linear-gradient(135deg, #d4af37, #f7d97d);
+      --white: #ffffff;
+      --offwhite: #f7f5ef;
+      --muted: #8f866c;
+      --dark: #222;
+      --radius: 26px;
+    }
+
+    * { margin:0; padding:0; box-sizing:border-box; font-family:"Poppins", sans-serif; }
+    body { background:var(--offwhite); color:var(--dark); }
+
+    /* HEADER */
+    header {
+      padding:28px 40px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      background:var(--white);
+      border-bottom:4px solid var(--gold);
+      box-shadow:0 10px 35px rgba(0,0,0,0.08);
+      border-radius:0 0 26px 26px;
+    }
+
+    .logo {
+      width:85px; height:85px;
+      background:var(--gold-gradient);
+      border-radius:22px;
+      display:flex; align-items:center; justify-content:center;
+      font-size:36px; font-weight:800; color:#000;
+      box-shadow:0 12px 30px rgba(212,175,55,0.35);
+    }
+
+    .header-call a {
+      background:var(--gold-gradient);
+      color:#000;
+      padding:16px 34px;
+      border-radius:999px;
+      font-size:22px;
+      font-weight:800;
+      text-decoration:none;
+      box-shadow:0 15px 40px rgba(212,175,55,0.35);
+    }
+
+    /* HERO */
+    .hero {
+      padding:100px 40px;
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:70px;
+      align-items:center;
+    }
+
+    .hero h1 {
+      font-size:60px;
+      font-weight:800;
+      background:var(--gold-gradient);
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+      line-height:1.15;
+    }
+
+    .hero p {
+      margin-top:20px;
+      font-size:22px;
+      color:var(--muted);
+      max-width:90%;
+    }
+
+    .cta-main {
+      display:inline-block;
+      margin-top:35px;
+      background:var(--gold-gradient);
+      color:#000;
+      padding:22px 48px;
+      border-radius:999px;
+      font-size:28px;
+      font-weight:800;
+      text-decoration:none;
+      box-shadow:0 25px 55px rgba(212,175,55,0.35);
+    }
+
+    .hero-img img {
+      width:100%; border-radius:30px;
+      border:6px solid var(--gold-light);
+      box-shadow:0 35px 60px rgba(0,0,0,0.2);
+    }
+
+    /* FEATURES */
+    .features-area {
+      padding:50px;
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(320px,1fr));
+      gap:40px;
+    }
+
+    .card {
+      background:var(--white);
+      padding:34px;
+      border-radius:var(--radius);
+      border-top:6px solid var(--gold);
+      box-shadow:0 20px 55px rgba(0,0,0,0.08);
+      transition:0.3s;
+    }
+
+    .card:hover {
+      transform:translateY(-8px);
+      box-shadow:0 30px 75px rgba(0,0,0,0.12);
+    }
+
+    .card h3 {
+      font-size:26px;
+      font-weight:700;
+      background:var(--gold-gradient);
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+      margin-bottom:12px;
+    }
+
+    .card p {
+      color:var(--muted);
+      font-size:18px;
+    }
+
+    /* REVIEWS */
+    .reviews {
+      margin:80px 40px;
+      background:var(--white);
+      padding:60px;
+      border-radius:var(--radius);
+      border-left:6px solid var(--gold);
+      box-shadow:0 30px 70px rgba(0,0,0,0.1);
+    }
+
+    .reviews h2 {
+      font-size:40px;
+      font-weight:800;
+      background:var(--gold-gradient);
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+    }
+
+    blockquote {
+      background:var(--offwhite);
+      padding:28px;
+      border-radius:18px;
+      margin-top:20px;
+      border-left:5px solid var(--gold);
+      color:var(--muted);
+      font-size:20px;
+      line-height:1.6;
+    }
+
+    /* WHATSAPP */
+    .whatsapp-btn {
+      text-align:center;
+      margin:70px 0;
+    }
+
+    .whatsapp-btn a {
+      background:#25D366;
+      padding:22px 50px;
+      border-radius:999px;
+      font-size:28px;
+      font-weight:800;
+      color:white;
+      text-decoration:none;
+      box-shadow:0 20px 50px rgba(0,0,0,0.2);
+    }
+
+    /* INSTAGRAM AD */
+    .insta-ad {
+      padding:70px;
+      background:var(--white);
+      border-radius:34px;
+      max-width:750px;
+      margin:100px auto;
+      box-shadow:0 45px 90px rgba(0,0,0,0.12);
+      text-align:center;
+      border:4px solid var(--gold);
+    }
+
+    .insta-ad h2 {
+      font-size:46px;
+      font-weight:800;
+      background:var(--gold-gradient);
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+      margin-bottom:20px;
+    }
+
+    .insta-ad p {
+      color:var(--muted);
+      font-size:22px;
+      margin-bottom:25px;
+    }
+
+    .insta-ad a {
+      display:inline-block;
+      background:var(--gold-gradient);
+      padding:20px 40px;
+      border-radius:999px;
+      font-size:30px;
+      font-weight:800;
+      color:#000;
+      text-decoration:none;
+      box-shadow:0 25px 55px rgba(212,175,55,0.35);
+    }
+
+    footer {
+      text-align:center;
+      padding:50px;
+      color:var(--muted);
+      font-size:18px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="logo">EC</div>
+    <div class="header-call">
+      <a href="tel:8189212536">Call: 818-921-2536</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h1>White & Gold Luxury Cleaning</h1>
+      <p>Premium carpet & upholstery cleaning • gold-standard results • same-day service</p>
+      <a href="tel:8189212536" class="cta-main">Call Now: 818-921-2536</a>
+    </div>
+    <div class="hero-img">
+      <img src="https://images.unsplash.com/photo-1603712725038-e933c9c207b2?auto=format&fit=crop&w=1200&q=80" />
+    </div>
+  </section>
+
+  <section class="features-area">
+    <div class="card"><h3>✨ Gold-Level Results</h3><p>Ultra high-end deep cleaning with elite professional equipment.</p></div>
+    <div class="card"><h3>⚡ Same-Day Service</h3><p>Fast arrival across NYC & Long Island.</p></div>
+    <div class="card"><h3>⭐ 5-Star Rated</h3><p>Trusted by hundreds of satisfied customers.</p></div>
+    <div class="card"><h3>💧 Deep Restoration</h3><p>Stains, spills, odors, pets — restored beautifully.</p></div>
+  </section>
+
+  <section class="reviews">
+    <h2>Client Testimonials</h2>
+    <blockquote>“Luxury-level cleaning. My home has never looked this good.” — Sarah, Manhattan</blockquote>
+    <blockquote>“Amazing results. Worth every dollar.” — David, Long Island</blockquote>
+    <blockquote>“Professional, fast, and stunning results.” — Melissa, Brooklyn</blockquote>
+  </section>
+
+  <div class="whatsapp-btn">
+    <a href="https://wa.me/18189212536">💬 WhatsApp Us</a>
+  </div>
+
+  <section class="insta-ad">
+    <h2>Empire Carpet & Upholstery</h2>
+    <p>Premium Cleaning • NYC & Long Island</p>
+    <a href="tel:18189212536">Call Now: 818-921-2536</a>
+  </section>
+
+  <footer>
+    Empire Carpet & Upholstery • NYC & Long Island • <a href="tel:8189212536">818-921-2536</a><br />© 2025 All rights reserved.
+  </footer>
+</body>
+</html>
